@@ -96,6 +96,7 @@ with right_col:
   st.dataframe(filtered_df, use_container_width=True, height=400)
 
 st.caption(
-    "Created by Begaiym Erkinbekova | Built with Python, Pandas, Streamlit &"
-    " Plotly"
+    "Data compiled from WGMS, CAIAG, SilkAdv, Wikipedia & regional"
+    " glaciological records | Built with Python, Pandas, Streamlit & Plotly"
 )
+
